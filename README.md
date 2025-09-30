@@ -68,4 +68,4 @@ For example:
 - **Amazon WAF & GuardDuty** → Threat detection & request filtering  
 - **Amazon CloudWatch** → Logging & monitoring  
 
----
+
